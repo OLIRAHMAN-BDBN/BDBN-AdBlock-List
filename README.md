@@ -13,10 +13,10 @@ Reclaim your focus, speed up your browsing, and enjoy a clutter-free internet! �
 
 | Platform | 🚫 Ads & Sponsors Removed | 🧹 Distractions & Clutter Hidden |
 | :--- | :--- | :--- |
-| **▶️ YouTube** | Pre-roll/mid-roll video ads, banner overlays, sponsored cards, & homepage mastheads, Shorts shelves, end-screen popups, & sidebar recommendations.
-| **𝕏 Twitter / X** | Promoted tweets, sponsored trends, & ad-injected timeline cards, "Who to follow" boxes, "Subscribe to Premium" nags, & algorithmic "For You" clutter.
-| **📸 Instagram** | Sponsored feed posts, Story ads, & Reels advertisements, "Suggested for you" feed injections, Explore page clutter, & login popups.
-| **📘 Facebook** | Sponsored feed posts, marketplace ads, & right-column banners & suggested group spam.
+| **▶️ YouTube** | Pre-roll/mid-roll video ads, banner overlays, sponsored cards, & homepage mastheads. | Shorts shelves, "People also watched" clutter, end-screen popups, & sidebar recommendations. |
+| **𝕏 Twitter / X** | Promoted tweets, sponsored trends, & ad-injected timeline cards. | "Who to follow" boxes, "Subscribe to Premium" nags, & algorithmic "For You" clutter. |
+| **📸 Instagram** | Sponsored feed posts, Story ads, & Reels advertisements. | "Suggested for you" feed injections, Explore page clutter, & login popups. |
+| **📘 Facebook** | Sponsored feed posts, marketplace ads, & right-column banners. | Reels & short videos blocks, "People You May Know," & suggested group spam. |
 
 ---
 
