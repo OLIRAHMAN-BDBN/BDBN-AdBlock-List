@@ -1,7 +1,7 @@
 BDBN-AdBlock-List
-🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO 🌿
+🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO
 
-🛡️ CleanWeb: AdBlock & Anti-Distraction Filter Lists 🚫✨
+# 🛡️ CleanWeb: AdBlock & Anti-Distraction Filter Lists 🚫✨
 
 Welcome to **CleanWeb**! A curated, high-performance collection of **Adblock Plus (ABP)** and **AdGuard** filter lists designed to eliminate intrusive ads, tracking scripts, and algorithmic distractions across the web's biggest social and video platforms.
 
@@ -20,7 +20,7 @@ Reclaim your focus, speed up your browsing, and enjoy a clutter-free internet! �
 
 ---
 
-⚙️ Compatibility
+## ⚙️ Compatibility
 
 These lists are built using standard **ABP** and **AdGuard** extended CSS & scriptlet syntax, making them compatible with:
 * 🛡️ **uBlock Origin** *(Recommended)*
@@ -30,7 +30,7 @@ These lists are built using standard **ABP** and **AdGuard** extended CSS & scri
 
 ---
 
-🚀 Quick Installation
+## 🚀 Quick Installation
 
 1. **Copy the Raw Filter URL** of the list you want to use from the section below. 📋
 2. Open your ad blocker's **Dashboard / Settings**. ⚙️
@@ -39,7 +39,7 @@ These lists are built using standard **ABP** and **AdGuard** extended CSS & scri
 
 ---
 
-📋 Available Filter Lists
+## 📋 Available Filter Lists
 
 ### 🌐 Master List (All-in-One)
 * **CleanWeb Complete** — *Blocks all ads and distractions across YouTube, Twitter/X, Instagram, and Facebook.*
