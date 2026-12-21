@@ -1,2 +1,77 @@
-# BDBN-AdBlock-List
+BDBN-AdBlock-List
 🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO 🌿
+
+🛡️ CleanWeb: AdBlock & Anti-Distraction Filter Lists 🚫✨
+
+Welcome to **CleanWeb**! A curated, high-performance collection of **Adblock Plus (ABP)** and **AdGuard** filter lists designed to eliminate intrusive ads, tracking scripts, and algorithmic distractions across the web's biggest social and video platforms.
+
+Reclaim your focus, speed up your browsing, and enjoy a clutter-free internet! ⚡🧘‍♂️
+
+---
+
+## 🎯 Supported Platforms & What Gets Blocked
+
+| Platform | 🚫 Ads & Sponsors Removed | 🧹 Distractions & Clutter Hidden |
+| :--- | :--- | :--- |
+| **▶️ YouTube** | Pre-roll/mid-roll video ads, banner overlays, sponsored cards, & homepage mastheads, Shorts shelves, end-screen popups, & sidebar recommendations.
+| **𝕏 Twitter / X** | Promoted tweets, sponsored trends, & ad-injected timeline cards, "Who to follow" boxes, "Subscribe to Premium" nags, & algorithmic "For You" clutter.
+| **📸 Instagram** | Sponsored feed posts, Story ads, & Reels advertisements, "Suggested for you" feed injections, Explore page clutter, & login popups.
+| **📘 Facebook** | Sponsored feed posts, marketplace ads, & right-column banners & suggested group spam.
+
+---
+
+⚙️ Compatibility
+
+These lists are built using standard **ABP** and **AdGuard** extended CSS & scriptlet syntax, making them compatible with:
+* 🛡️ **uBlock Origin** *(Recommended)*
+* 🔰 **AdGuard** (Browser Extension, Desktop, & Mobile Apps)
+* 🛑 **Adblock Plus (ABP)**
+* 🦁 **Brave Browser** (Custom Filter Lists)
+
+---
+
+🚀 Quick Installation
+
+1. **Copy the Raw Filter URL** of the list you want to use from the section below. 📋
+2. Open your ad blocker's **Dashboard / Settings**. ⚙️
+3. Navigate to the **Filter Lists** (or *Custom Filters*) tab. 📂
+4. Paste the URL into the **"Import" / "Custom"** field and click **Apply / Update**. ✅
+
+---
+
+📋 Available Filter Lists
+
+### 🌐 Master List (All-in-One)
+* **CleanWeb Complete** — *Blocks all ads and distractions across YouTube, Twitter/X, Instagram, and Facebook.*
+* 
+
+🧩 Modular Lists (Pick & Choose)
+
+• ▶️ YouTube Pure — Ad-free playback + Shorts & recommendation blocker.
+https://githubusercontent.com
+
+• 𝕏 Twitter / X Minimal — Removes promoted posts, Premium nags, and sidebar noise
+https://githubusercontent.com
+
+• 📸 Instagram Focus — Strips sponsored posts and "Suggested" feed clutter.
+https://githubusercontent.com
+
+• 📘 Facebook Declutter — Hides sponsored content, ads and trackers.
+https://githubusercontent.com
+
+🤝 Contributing & Reporting Issues
+
+Found a stubborn ad that slipped through, or did a site update break a layout? 🛠️
+• 🐛 Report a Bug: Open an Issue with the website URL, screenshot, and the ad blocker you are using.
+• 💡 Submit a Filter: Fork the repository and open a Pull Request with your tested ABP/AdGuard rules.
+
+📜 License & Disclaimer
+
+Distributed under the MIT License. See LICENSE for more information.
+Disclaimer: This project is independently maintained and is not affiliated with YouTube, Google, X Corp, Meta, Adblock Plus, or AdGuard.
+
+If you'd like to customize this further, let me know:
+• Your GitHub username and repository name so I can replace the placeholder URLs
+• Any extra websites (e.g., Reddit, TikTok, LinkedIn) you plan to include
+• Whether you want badges (like build status, license, or filter count shields) added at the top
+I can update the file to match your exact setup.
