@@ -2,7 +2,7 @@
 ! Title: YouTube Pure (ABP)
 ! Modifying At # December 21, 2026 22:02:10
 ! Description:  ▶️ YouTube Pure — Ad-free playback + Shorts & recommendation blocker.
-! Homepage: https://github.com
+! Homepage: https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/
 
 ! ==================================================
 ! 1. GLOBAL (youtube.com)
