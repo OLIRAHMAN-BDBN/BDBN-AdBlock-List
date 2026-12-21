@@ -12,26 +12,63 @@ jobs:
   update-timestamp:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref }}
       - name: Refresh timestamp
-        run: |
-          timestamp="$(TZ=Asia/Dhaka date '+%B %d, %Y %H:%M:%S')"
-          python - "$timestamp" <<'PY'
-          from pathlib import Path
-          import sys
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPOSITORY: ${{ github.repository }}
+          REF_NAME: ${{ github.ref_name }}
+        run: node <<'NODE'
+          const filePath = "YouTube AdBlock (ABP).txt";
+          const apiUrl = `https://api.github.com/repos/${process.env.REPOSITORY}/contents/${encodeURIComponent(filePath)}`;
+          const headers = {
+            Accept: "application/vnd.github+json",
+            Authorization: `Bearer ${process.env.GH_TOKEN}`,
+            "X-GitHub-Api-Version": "2022-11-28",
+          };
 
-          path = Path("YouTube AdBlock (ABP).txt")
-          lines = path.read_text().splitlines()
-          lines = [line for line in lines if not line.startswith("Modifying At # ")]
-          lines.insert(0, f"Modifying At # {sys.argv[1]}")
-          path.write_text("\n".join(lines) + "\n")
-          PY
-          if ! git diff --quiet -- "YouTube AdBlock (ABP).txt"; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- "YouTube AdBlock (ABP).txt"
-            git commit -m "Update BDT modification timestamp"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
-          fi
+          const currentResponse = await fetch(`${apiUrl}?ref=${encodeURIComponent(process.env.REF_NAME)}`, { headers });
+          if (!currentResponse.ok) {
+            throw new Error(`Could not read ${filePath}: ${currentResponse.status} ${await currentResponse.text()}`);
+          }
+          const current = await currentResponse.json();
+          if (current.encoding !== "base64") {
+            throw new Error(`Unexpected content encoding for ${filePath}: ${current.encoding}`);
+          }
+
+          const text = Buffer.from(current.content, "base64").toString("utf8");
+          const parts = Object.fromEntries(
+            new Intl.DateTimeFormat("en-US", {
+              timeZone: "Asia/Dhaka",
+              month: "long",
+              day: "2-digit",
+              year: "numeric",
+              hour: "2-digit",
+              minute: "2-digit",
+              second: "2-digit",
+              hourCycle: "h23",
+            }).formatToParts(new Date()).map(({ type, value }) => [type, value]),
+          );
+          const timestamp = `${parts.month} ${parts.day}, ${parts.year} ${parts.hour}:${parts.minute}:${parts.second}`;
+          const newline = text.includes("\r\n") ? "\r\n" : "\n";
+          const hadTrailingNewline = text.endsWith("\n");
+          let lines = text.split(/\r?\n/);
+          if (hadTrailingNewline) lines.pop();
+          lines = lines.filter((line) => !line.startsWith("Modifying At # "));
+          lines.unshift(`Modifying At # ${timestamp}`);
+          let updatedText = lines.join(newline);
+          if (hadTrailingNewline) updatedText += newline;
+
+          const updateResponse = await fetch(apiUrl, {
+            method: "PUT",
+            headers: { ...headers, "Content-Type": "application/json" },
+            body: JSON.stringify({
+              message: "Update BDT modification timestamp",
+              content: Buffer.from(updatedText, "utf8").toString("base64"),
+              sha: current.sha,
+              branch: process.env.REF_NAME,
+            }),
+          });
+          if (!updateResponse.ok) {
+            throw new Error(`Could not update ${filePath}: ${updateResponse.status} ${await updateResponse.text()}`);
+          }
+        NODE
