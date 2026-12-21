@@ -1,0 +1,288 @@
+Modifying At # December 21, 2026 20:24:39
+[Adblock Plus 2.0]
+! Title: YouTube Pure (ABP)
+! Description:  ▶️ YouTube Pure — Ad-free playback + Shorts & recommendation blocker.
+! Homepage: https://github.com
+
+! ==================================================
+! 1. GLOBAL (youtube.com)
+! ==================================================
+
+! --------------------------------------------------
+! Network & Search
+! --------------------------------------------------
+
+! Block search suggestion requests (credit: https://github.com)
+||suggestqueries*.youtube.com^
+
+! --------------------------------------------------
+! Shorts — Core Attributes & Navigation
+! --------------------------------------------------
+
+youtube.com##*[is_short]
+youtube.com#?#yt-tab-shape:has-text(/^Shorts$/i)
+youtube.com#?#yt-chip-cloud-chip-renderer:has-text(/^Shorts$/i)
+youtube.com##a[title="Shorts"]
+
+! --------------------------------------------------
+! Video Player — Endscreen & Overlays
+! --------------------------------------------------
+
+youtube.com##.html5-endscreen
+youtube.com##.ytp-fullscreen-grid-stills-container
+youtube.com##div.ytp-pause-overlay
+youtube.com##.ytp-ce-element
+youtube.com##.ytp-cards-teaser
+youtube.com##button.ytp-button.ytp-cards-button
+
+! --------------------------------------------------
+! Video Player — Controls & Metadata
+! --------------------------------------------------
+
+youtube.com##a.ytp-next-button
+youtube.com###menu-container
+youtube.com###actions
+youtube.com##button[scissor_button]
+youtube.com##like-button-view-model .yt-spec-button-shape-next__button-text-content
+youtube.com###owner-sub-count
+youtube.com##yt-chip-cloud-chip-renderer[hide-chip]
+youtube.com###chat
+
+! --------------------------------------------------
+! Comments — Core
+! --------------------------------------------------
+
+youtube.com###comments
+youtube.com###comment-teaser
+youtube.com###author-text
+youtube.com###author-thumbnail
+
+! --------------------------------------------------
+! Shared UI & Metadata Cleanup
+! --------------------------------------------------
+
+youtube.com##grid-shelf-view-model.ytGridShelfViewModelHost
+youtube.com##.ytVideoMetadataCarouselViewModelHost
+youtube.com##.ytwHowThisWasMadeSectionViewModelHost
+youtube.com###logo
+youtube.com###metadata
+youtube.com###channel-info
+youtube.com##div.ytContentMetadataViewModelMetadataRow
+youtube.com##.ytThumbnailOverlayBadgeViewModelLarge.ytThumbnailOverlayBadgeViewModelTopStart.ytThumbnailOverlayBadgeViewModelHost
+youtube.com##.ytBadgeShapeText
+youtube.com###badges
+youtube.com##.ytLockupMetadataViewModelAvatar
+youtube.com###info-container
+youtube.com##.ytBadgeShapeTypography.ytBadgeShapeModern.ytBadgeShapeNoText.ytBadgeShapeDefault.ytBadgeShapeHost
+youtube.com###social-links
+
+
+! ==================================================
+! 2. DESKTOP (www.youtube.com)
+! ==================================================
+
+! --------------------------------------------------
+! Ads (Desktop)
+! --------------------------------------------------
+
+www.youtube.com##ytd-mealbar-promo-renderer
+www.youtube.com##ytd-carousel-ad-renderer
+www.youtube.com##ytd-ad-slot-renderer
+www.youtube.com##ytd-action-companion-ad-renderer
+www.youtube.com##.ytd-display-ad-renderer
+www.youtube.com###masthead-ad
+
+! --------------------------------------------------
+! Shorts — Core & Legacy Overlay (Desktop)
+! --------------------------------------------------
+
+www.youtube.com##ytd-video-renderer[is_short="true"]
+www.youtube.com##ytd-rich-item-renderer[is_short="true"]
+www.youtube.com##ytd-grid-video-renderer[is_short]
+
+! Legacy overlay fallback
+www.youtube.com#?#ytd-video-renderer:has([overlay-style="SHORTS"])
+www.youtube.com#?#ytd-rich-item-renderer:has([overlay-style="SHORTS"])
+www.youtube.com#?#ytd-grid-video-renderer:has([overlay-style="SHORTS"])
+
+! --------------------------------------------------
+! Shorts — Shelves & Navigation (Desktop)
+! --------------------------------------------------
+
+www.youtube.com##ytd-reel-shelf-renderer
+www.youtube.com#?#ytd-rich-section-renderer:has-text(/Shorts/i)
+www.youtube.com#?#ytd-guide-entry-renderer:has-text(/^Shorts$/i)
+www.youtube.com#?#ytd-mini-guide-entry-renderer:has-text(/^Shorts$/i)
+www.youtube.com##ytd-mini-guide-entry-renderer[aria-label="Shorts"]
+
+! --------------------------------------------------
+! Thumbnails & Hover Effects (Desktop)
+! --------------------------------------------------
+
+www.youtube.com###video-preview
+www.youtube.com##ytd-thumbnail-overlay-loading-preview-renderer[is-preview-loading]
+www.youtube.com###mouseover-overlay
+
+! Uncomment if you want NO thumbnails at all
+! www.youtube.com##ytd-thumbnail
+
+! --------------------------------------------------
+! Homepage (Desktop)
+! --------------------------------------------------
+
+! Remove homepage entirely
+www.youtube.com##ytd-browse[page-subtype="home"]
+
+! If homepage is enabled, keep it minimal
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > div#header
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > #contents > ytd-rich-grid-row:nth-child(n+2)
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > #contents > ytd-rich-grid-row + ytd-rich-section-renderer
+
+! --------------------------------------------------
+! Sidebar / Related Videos (Desktop)
+! --------------------------------------------------
+
+! Kill entire right sidebar
+www.youtube.com###secondary
+www.youtube.com###related
+
+! Left navigation drawer
+www.youtube.com##tp-yt-app-drawer#guide
+www.youtube.com##ytd-mini-guide-renderer[role="navigation"]
+www.youtube.com##yt-icon-button#guide-button
+
+! --------------------------------------------------
+! Left Bar — Links & Sections (Desktop)
+! --------------------------------------------------
+
+www.youtube.com##a:not(#logo)[href="/"]
+www.youtube.com##a[href="/feed/trending"]
+www.youtube.com##a[href="/feed/explore"]
+www.youtube.com##a[href="/feed/subscriptions"]
+
+www.youtube.com#?#ytd-guide-section-renderer #guide-section-title:-abp-contains(Explore)
+www.youtube.com#?#ytd-guide-entry-renderer:has(> [title="Music"])
+www.youtube.com#?#ytd-guide-entry-renderer:has(> [title="Movies & TV"])
+www.youtube.com#?#ytd-guide-entry-renderer:has(> [title="Live"])
+www.youtube.com#?#ytd-guide-entry-renderer:has(> [title="Gaming"])
+www.youtube.com#?#ytd-guide-entry-renderer:has(> [title="Podcasts"])
+www.youtube.com#?#ytd-guide-entry-renderer:has(> [title="Playables"])
+www.youtube.com#?#ytd-guide-entry-renderer:has(> [title="Memberships"])
+
+www.youtube.com#?#ytd-guide-collapsible-entry-renderer:has(#expander-item:-abp-contains(Show more))
+www.youtube.com#?#ytd-guide-section-renderer:has(ytd-guide-collapsible-entry-renderer)
+www.youtube.com#?#ytd-guide-section-renderer:has(#guide-section-title:-abp-contains(More from YouTube))
+
+www.youtube.com#?#ytd-guide-entry-renderer:has(> [title="YouTube Premium"])
+www.youtube.com#?#ytd-guide-entry-renderer:has(> [title="YouTube Music"])
+www.youtube.com#?#ytd-guide-entry-renderer:has(> [title="YouTube Kids"])
+www.youtube.com#?#ytd-guide-entry-renderer:has(> [title="Report history"])
+
+www.youtube.com###guide-links-primary
+www.youtube.com###guide-links-secondary
+www.youtube.com###copyright
+
+! --------------------------------------------------
+! Comments (Desktop)
+! --------------------------------------------------
+
+www.youtube.com##ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-comments-section"]
+www.youtube.com##ytd-comment-thread-renderer:not([timestamp_comment])
+www.youtube.com###replies.ytd-comment-thread-renderer
+www.youtube.com###vote-count-middle.ytd-comment-action-buttons-renderer
+
+! --------------------------------------------------
+! Search Results (Desktop)
+! --------------------------------------------------
+
+! Hide YouTube search suggestions ( PC )
+www.youtube.com##.ytSearchboxComponentSuggestionsContainer
+
+! Promoted results
+www.youtube.com###container.ytd-search ytd-search-pyv-renderer
+
+! Shorts in search
+www.youtube.com###container.ytd-search ytd-video-renderer[is_short="true"]
+www.youtube.com###container.ytd-search ytd-reel-shelf-renderer
+www.youtube.com###container.ytd-search grid-shelf-view-model.ytGridShelfViewModelHost
+
+! Latest from shelf in search result
+www.youtube.com##ytd-shelf-renderer.ytd-item-section-renderer.style-scope > .ytd-shelf-renderer.style-scope
+
+! Extra shelves & infinite scroll
+! www.youtube.com###container.ytd-search ytd-shelf-renderer
+! www.youtube.com##.ytd-search #contents > ytd-continuation-item-renderer
+
+! --------------------------------------------------
+! Channel Page & Subscriptions (Desktop)
+! --------------------------------------------------
+
+www.youtube.com##*[is-channel-for-you-section]
+
+! Grid view
+www.youtube.com##ytd-grid-video-renderer[is_sub_short]
+www.youtube.com##ytd-grid-video-renderer[badge-text]
+
+! Rich view
+www.youtube.com##ytd-rich-item-renderer[is_sub_short]
+www.youtube.com##ytd-rich-item-renderer[badge-text]
+
+! --------------------------------------------------
+! Header, Description & Theater Mode (Desktop)
+! --------------------------------------------------
+
+www.youtube.com##ytd-notification-topbar-button-renderer
+www.youtube.com##ytd-item-section-renderer[is-playlist-suggestions]
+www.youtube.com##ytd-info-panel-container-renderer
+
+! People also search for
+www.youtube.com##ytd-horizontal-card-list-renderer.ytd-item-section-renderer.style-scope
+
+! AI-generated description, transcript & infocards
+www.youtube.com###video-summary > .ytd-structured-description-content-renderer.style-scope
+www.youtube.com##ytd-video-description-transcript-section-renderer.ytd-structured-description-content-renderer.style-scope
+www.youtube.com##ytd-video-description-infocards-section-renderer.ytd-structured-description-content-renderer.style-scope
+www.youtube.com###structured-description > .ytd-structured-description-content-renderer.style-scope
+www.youtube.com##.ytd-video-owner-renderer.style-scope.yt-simple-endpoint
+
+! Header icons & video snippets
+www.youtube.com###end > .ytd-masthead.style-scope
+www.youtube.com###voice-search-button > .ytd-masthead.style-scope > yt-button-shape
+www.youtube.com##.ytd-video-renderer.style-scope.metadata-snippet-container
+www.youtube.com##.ytd-video-renderer.style-scope.metadata-snippet-container-one-line
+
+! Search
+! www.youtube.com###masthead > .ytd-masthead.style-scope
+
+! Full window mode (Theater Mode element hiding only)
+www.youtube.com#?#ytd-app[is-watch-page]:has(ytd-watch-flexy[theater]) #masthead-container
+www.youtube.com##ytd-watch-flexy[theater] video[style*=" top: -"]
+
+
+! ==================================================
+! 3. MOBILE & TABLET (m.youtube.com)
+! ==================================================
+
+! --------------------------------------------------
+! Ads (Mobile)
+! --------------------------------------------------
+
+m.youtube.com##ytm-companion-ad-renderer
+m.youtube.com##ytm-promoted-sparkles-web-renderer
+
+! --------------------------------------------------
+! Shorts (Mobile)
+! --------------------------------------------------
+
+m.youtube.com##ytm-reel-shelf-renderer
+m.youtube.com##ytm-search ytd-video-renderer[is_short="true"]
+m.youtube.com##ytm-search ytm-video-with-context-renderer[is_short="true"]
+m.youtube.com##ytm-search ytm-reel-shelf-renderer
+
+! --------------------------------------------------
+! Tablet Layout Suggestions
+! --------------------------------------------------
+
+m.youtube.com##ytd-item-section-renderer.ytd-watch-next-secondary-results-renderer.style-scope > .ytd-item-section-renderer.style-scope
+m.youtube.com###scroll-container > .yt-chip-cloud-renderer.style-scope
