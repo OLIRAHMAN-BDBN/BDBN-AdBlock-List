@@ -1,4 +1,4 @@
-Modifying At # December 21, 2026 20:24:39
+! Last modified: 2026-12-21 15:55:51 UTC
 [Adblock Plus 2.0]
 ! Title: YouTube Pure (ABP)
 ! Description:  ▶️ YouTube Pure — Ad-free playback + Shorts & recommendation blocker.
