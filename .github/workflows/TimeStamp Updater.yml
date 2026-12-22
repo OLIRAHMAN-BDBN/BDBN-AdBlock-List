@@ -1,4 +1,4 @@
-name: Update modification timestamp
+name: UpDate Modification TimeStamp
 
 on:
   push:
@@ -14,12 +14,12 @@ concurrency:
 
 jobs:
   update-timestamp:
-    if: github.actor != 'github-actions[bot]'
+    if: github.event.head_commit.message != 'Update BDT modification timestamp'
     runs-on: ubuntu-latest
     steps:
       - name: Refresh BDT timestamp through the GitHub API
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.MY_PAT }}
           REPOSITORY: ${{ github.repository }}
           BRANCH: ${{ github.ref_name }}
         run: |
@@ -36,7 +36,7 @@ jobs:
           branch = os.environ["BRANCH"]
           path = "YouTube Pure (ABP).txt"
           encoded_path = quote(path, safe="")
-          url = f"https://api.github.com/repos/{repository}/contents/{encoded_path}?ref={branch}"
+          url = f"https://github.com{repository}/contents/{encoded_path}?ref={branch}"
           headers = {
               "Accept": "application/vnd.github+json",
               "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
@@ -71,7 +71,7 @@ jobs:
               "sha": file_data["sha"],
               "branch": branch,
           }
-          update_url = f"https://api.github.com/repos/{repository}/contents/{encoded_path}"
+          update_url = f"https://github.com{repository}/contents/{encoded_path}"
           request = Request(
               update_url,
               data=json.dumps(payload).encode("utf-8"),
