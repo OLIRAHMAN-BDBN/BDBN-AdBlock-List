@@ -12,15 +12,19 @@
 ! Network & Search (Global)
 ! --------------------------------------------------
 
-! Block search autocomplete & suggestion endpoints
-! ||suggestqueries*.youtube.com^
-! ||suggestqueries*.google.com^$domain=youtube.com
-! ||google.com
-! ||youtube.com*
+! Block search autocomplete & suggestion endpoints (Desktop only)
+||suggestqueries*.youtube.com^$domain=youtube.com
+||suggestqueries*.google.com^$domain=youtube.com
+||google.com
 
-! Block search history & trending query APIs
-! ||youtube.com*
-! ||youtube.com*
+! Allow search suggestions on Mobile
+@@||suggestqueries*.youtube.com^$domain=youtube.com
+@@||suggestqueries*.google.com^$domain=youtube.com
+@@||google.com
+
+! Block search history & trending query APIs (Desktop only)
+||youtube.com*
+||youtube.com*
 
 ! Block telemetry, logging & tracking endpoints
 ||youtube.com*
