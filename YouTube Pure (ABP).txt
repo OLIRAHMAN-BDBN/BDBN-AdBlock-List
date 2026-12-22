@@ -313,10 +313,10 @@ m.youtube.com##ytm-promoted-sparkles-web-renderer
 ! --------------------------------------------------
 
 ! Hide mobile search suggestion lists & recent searches
-youtube.com## ytm-search-suggestions-section-renderer
-youtube.com##.searchbox-suggestions
-youtube.com##.gstl_50.sbdd_a
-youtube.com## ytm-search-suggestion-renderer
+! youtube.com## ytm-search-suggestions-section-renderer
+! youtube.com##.searchbox-suggestions
+! youtube.com##.gstl_50.sbdd_a
+! youtube.com## ytm-search-suggestion-renderer
 
 ! Hide mobile voice search & search header clutter
 youtube.com##.mobile-topbar-header-voice-search-button
