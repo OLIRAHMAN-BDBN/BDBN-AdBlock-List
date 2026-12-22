@@ -9,11 +9,34 @@
 ! ==================================================
 
 ! --------------------------------------------------
-! Network & Search
+! Network & Search (Global)
 ! --------------------------------------------------
 
-! Block search suggestion requests (credit: https://github.com)
+! Block search autocomplete & suggestion endpoints
 ||suggestqueries*.youtube.com^
+||suggestqueries*.google.com^$domain=youtube.com
+||google.com
+||youtube.com*
+
+! Block search history & trending query APIs
+||youtube.com*
+||youtube.com*
+
+! Block telemetry, logging & tracking endpoints
+||youtube.com*
+||youtube.com*
+||youtube.com*
+||youtube.com*
+||youtube.com*
+||youtube.com*
+
+! Block network-level ad & promotional requests
+||doubleclick.net^$domain=youtube.com
+||googleadservices.com^$domain=youtube.com
+||googlesyndication.com^$domain=youtube.com
+||youtube.com*
+||youtube.com*
+||youtube.com_*
 
 ! --------------------------------------------------
 ! Shorts — Core Attributes & Navigation
@@ -91,6 +114,20 @@ www.youtube.com##ytd-ad-slot-renderer
 www.youtube.com##ytd-action-companion-ad-renderer
 www.youtube.com##.ytd-display-ad-renderer
 www.youtube.com###masthead-ad
+
+! --------------------------------------------------
+! Search & Autocomplete (Desktop)
+! --------------------------------------------------
+
+! Hide search suggestion dropdowns & overlays
+youtube.com##.ytSearchboxComponentSuggestionsContainer
+youtube.com##.gstl_50.sbdd_a
+youtube.com## ytd-searchbox[has-focus] #suggestions
+youtube.com## ytd-searchbox #search-clear-button
+
+! Hide voice search & search bar clutter
+youtube.com###voice-search-button
+youtube.com## ytd-search-filter-renderer[has-chips]
 
 ! --------------------------------------------------
 ! Shorts — Core & Legacy Overlay (Desktop)
@@ -270,6 +307,20 @@ www.youtube.com##ytd-watch-flexy[theater] video[style*=" top: -"]
 
 m.youtube.com##ytm-companion-ad-renderer
 m.youtube.com##ytm-promoted-sparkles-web-renderer
+
+! --------------------------------------------------
+! Search & Autocomplete (Mobile)
+! --------------------------------------------------
+
+! Hide mobile search suggestion lists & recent searches
+youtube.com## ytm-search-suggestions-section-renderer
+youtube.com##.searchbox-suggestions
+youtube.com##.gstl_50.sbdd_a
+youtube.com## ytm-search-suggestion-renderer
+
+! Hide mobile voice search & search header clutter
+youtube.com##.mobile-topbar-header-voice-search-button
+youtube.com## ytm-chip-cloud-renderer.search-filter-chips
 
 ! --------------------------------------------------
 ! Shorts (Mobile)
