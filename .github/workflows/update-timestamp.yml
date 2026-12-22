@@ -28,13 +28,15 @@ jobs:
           import json
           import os
           from datetime import datetime
+          from urllib.parse import quote
           from urllib.request import Request, urlopen
           from zoneinfo import ZoneInfo
 
           repository = os.environ["REPOSITORY"]
           branch = os.environ["BRANCH"]
           path = "YouTube Pure (ABP).txt"
-          url = f"https://api.github.com/repos/{repository}/contents/{path}?ref={branch}"
+          encoded_path = quote(path, safe="")
+          url = f"https://api.github.com/repos/{repository}/contents/{encoded_path}?ref={branch}"
           headers = {
               "Accept": "application/vnd.github+json",
               "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
@@ -69,7 +71,7 @@ jobs:
               "sha": file_data["sha"],
               "branch": branch,
           }
-          update_url = f"https://api.github.com/repos/{repository}/contents/{path}"
+          update_url = f"https://api.github.com/repos/{repository}/contents/{encoded_path}"
           request = Request(
               update_url,
               data=json.dumps(payload).encode("utf-8"),
