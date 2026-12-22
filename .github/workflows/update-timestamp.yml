@@ -17,23 +17,37 @@ jobs:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref }}
-
-      - name: Refresh BDT timestamp before the description
+      - name: Refresh BDT timestamp through the GitHub API
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
         run: |
           python3 - <<'PYCODE'
+          import base64
+          import json
+          import os
           from datetime import datetime
-          from pathlib import Path
+          from urllib.request import Request, urlopen
           from zoneinfo import ZoneInfo
 
-          path = Path("YouTube Pure (ABP).txt")
-          text = path.read_text(encoding="utf-8")
-          newline = "\r\n" if "\r\n" in text else "\n"
-          had_trailing_newline = text.endswith("\n")
+          repository = os.environ["REPOSITORY"]
+          branch = os.environ["BRANCH"]
+          path = "YouTube Pure (ABP).txt"
+          url = f"https://api.github.com/repos/{repository}/contents/{path}?ref={branch}"
+          headers = {
+              "Accept": "application/vnd.github+json",
+              "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+              "X-GitHub-Api-Version": "2022-11-28",
+          }
+
+          with urlopen(Request(url, headers=headers)) as response:
+              file_data = json.load(response)
+          original = base64.b64decode(file_data["content"]).decode("utf-8")
+          newline = "\r\n" if "\r\n" in original else "\n"
+          had_trailing_newline = original.endswith("\n")
           lines = [
-              line for line in text.splitlines()
+              line for line in original.splitlines()
               if not line.startswith("! Last modified:")
               and not line.startswith("! Modifying At # ")
               and not line.startswith("Modifying At # ")
@@ -47,14 +61,21 @@ jobs:
 
           timestamp = datetime.now(ZoneInfo("Asia/Dhaka")).strftime("%B %d, %Y %H:%M:%S")
           lines.insert(description_index, f"! Modifying At # {timestamp}")
-          with path.open("w", encoding="utf-8", newline="") as file:
-              file.write(newline.join(lines) + (newline if had_trailing_newline else ""))
+          updated = newline.join(lines) + (newline if had_trailing_newline else "")
+          encoded = base64.b64encode(updated.encode("utf-8")).decode("ascii")
+          payload = {
+              "message": "Update BDT modification timestamp",
+              "content": encoded,
+              "sha": file_data["sha"],
+              "branch": branch,
+          }
+          update_url = f"https://api.github.com/repos/{repository}/contents/{path}"
+          request = Request(
+              update_url,
+              data=json.dumps(payload).encode("utf-8"),
+              headers={**headers, "Content-Type": "application/json"},
+              method="PUT",
+          )
+          with urlopen(request) as response:
+              print(f"Updated timestamp in commit {json.load(response)['commit']['sha']}")
           PYCODE
-
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- "YouTube Pure (ABP).txt"
-          if ! git diff --cached --quiet; then
-            git commit -m "Update BDT modification timestamp"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
-          fi
