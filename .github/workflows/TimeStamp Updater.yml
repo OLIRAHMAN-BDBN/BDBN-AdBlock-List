@@ -36,8 +36,8 @@ jobs:
           branch = os.environ["BRANCH"]
           path = "YouTube Pure (ABP).txt"
           encoded_path = quote(path, safe="")
-         host = ".".join(["api", "github", "com"]) 
-         url = "https://" + host + f"/repos/{repository}/contents/{encoded_path}?ref={branch}"
+          host = ".".join(["api", "github", "com"]) 
+          url = "https://" + host + f"/repos/{repository}/contents/{encoded_path}?ref={branch}"
           headers = {
               "Accept": "application/vnd.github+json",
               "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
