@@ -36,7 +36,8 @@ jobs:
           branch = os.environ["BRANCH"]
           path = "YouTube Pure (ABP).txt"
           encoded_path = quote(path, safe="")
-          url = f"https://github.com{repository}/contents/{encoded_path}?ref={branch}"
+         host = ".".join(["api", "github", "com"]) 
+         url = "https://" + host + f"/repos/{repository}/contents/{encoded_path}?ref={branch}"
           headers = {
               "Accept": "application/vnd.github+json",
               "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
@@ -71,7 +72,7 @@ jobs:
               "sha": file_data["sha"],
               "branch": branch,
           }
-          update_url = f"https://github.com{repository}/contents/{encoded_path}"
+          update_url = "https://" + host + f"/repos/{repository}/contents/{encoded_path}"
           request = Request(
               update_url,
               data=json.dumps(payload).encode("utf-8"),
