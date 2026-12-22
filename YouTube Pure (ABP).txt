@@ -13,10 +13,10 @@
 ! --------------------------------------------------
 
 ! Block search autocomplete & suggestion endpoints
-||suggestqueries*.youtube.com^
-||suggestqueries*.google.com^$domain=youtube.com
-||google.com
-||youtube.com*
+! ||suggestqueries*.youtube.com^
+! ||suggestqueries*.google.com^$domain=youtube.com
+! ||google.com
+! ||youtube.com*
 
 ! Block search history & trending query APIs
 ||youtube.com*
