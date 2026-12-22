@@ -1,5 +1,5 @@
 [Adblock Plus 2.0]
-! Title: Remove YouTube Distraction (ABP Format)
+! Title: YouTube Pure (ABP)
 ! Description: Hide shorts, ads, comments, infinite scroll, and other distractions from YouTube.
 ! Last modified: December 22, 2026 22:11:00 BDT
 ! Homepage: https://github.com
