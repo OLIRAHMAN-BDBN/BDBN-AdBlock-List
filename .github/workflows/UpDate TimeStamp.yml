@@ -1,4 +1,4 @@
-name: Update AdBlock Timestamp
+name: UpDate AdBlock TimeStamp
 
 on:
   workflow_dispatch:
@@ -11,12 +11,19 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-timestamp
+  cancel-in-progress: true
+
 jobs:
   update-timestamp:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Update timestamp in BDT
         run: |
@@ -27,4 +34,9 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@github.com"
           git config --local user.name "github-actions[bot]"
-          git diff --quiet && git diff --staged --quiet || (git add "YouTube Pure (ABP).txt" && git commit -m "Update timestamp [skip ci]" && git push)
+          if ! git diff --quiet; then
+            git add "YouTube Pure (ABP).txt"
+            git commit -m "Update timestamp [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi
