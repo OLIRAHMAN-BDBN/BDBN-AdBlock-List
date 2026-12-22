@@ -1,0 +1,29 @@
+name: UpDate AdBlock TimeStamp
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'YouTube Pure (ABP).txt'
+
+permissions:
+  contents: write
+
+jobs:
+  update-timestamp:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update timestamp in BDT
+        run: |
+          CURRENT_DATE=$(TZ='Asia/Dhaka' date +'%B %d, %Y %H:%M:%S BDT')
+          sed -i "s/^! Last modified:.*/! Last modified: $CURRENT_DATE/" "YouTube Pure (ABP).txt"
+
+      - name: Commit and push updated file
+        run: |
+          git config --local user.email "github-actions[bot]@github.com"
+          git config --local user.name "github-actions[bot]"
+          git diff --quiet && git diff --staged --quiet || (git add "YouTube Pure (ABP).txt" && git commit -m "Update timestamp [skip ci]" && git push)
