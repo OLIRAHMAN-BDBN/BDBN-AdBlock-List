@@ -13,8 +13,8 @@
 ! --------------------------------------------------
 
 ! Block search autocomplete & suggestion endpoints
-||suggestqueries*.youtube.com^$domain=youtube.com
-||suggestqueries*.google.com^$domain=youtube.com
+! ||suggestqueries*.youtube.com^$domain=youtube.com
+! ||suggestqueries*.google.com^$domain=youtube.com
 ! ||google.com
 
 ! Allow search suggestions
