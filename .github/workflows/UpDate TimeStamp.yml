@@ -1,6 +1,7 @@
-name: UpDate AdBlock TimeStamp
+name: Update AdBlock Timestamp
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
