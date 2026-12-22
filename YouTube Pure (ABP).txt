@@ -27,12 +27,12 @@
 ! ||youtube.com*
 
 ! Block telemetry, logging & tracking endpoints
-||youtube.com*
-||youtube.com*
-||youtube.com*
-||youtube.com*
-||youtube.com*
-||youtube.com*
+! ||youtube.com*
+! ||youtube.com*
+! ||youtube.com*
+! ||youtube.com*
+! ||youtube.com*
+! ||youtube.com*
 
 ! Block network-level ad & promotional requests
 ||doubleclick.net^$domain=youtube.com
