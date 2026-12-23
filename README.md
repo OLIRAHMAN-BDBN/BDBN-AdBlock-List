@@ -1,4 +1,4 @@
-# 🇧🇩 -- BDBN AdBlock List -- 🇧🇩
+# 🇧🇩 - BDBN ADBLOCK LIST -  🇧🇩
 
 ## 🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO 🌿
 
