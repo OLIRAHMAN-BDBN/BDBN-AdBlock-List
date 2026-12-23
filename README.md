@@ -1,7 +1,8 @@
-BDBN AdBlock List
-🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO 🌿
+# BDBN AdBlock List
 
-# 🛡️ CleanWeb: AdBlock & Anti-Distraction Filter Lists 🚫✨
+## 🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO 🌿
+
+### 🛡️ CleanWeb: AdBlock & Anti-Distraction Filter Lists 🚫✨
 
 Welcome to **CleanWeb**! A curated, high-performance collection of **Adblock Plus (ABP)** and **AdGuard** filter lists designed to eliminate intrusive ads, tracking scripts, and algorithmic distractions across the web's biggest social and video platforms.
 
