@@ -16,6 +16,103 @@ youtube.com##ytd-action-companion-ad-renderer
 youtube.com##.ytd-display-ad-renderer
 youtube.com###masthead-ad
 
+! ==================================================
+!  GLOBAL (DESKTOP & MOBILE)
+! ==================================================
+
+! --------------------------------------------------
+! Shorts -- Internal Attributes
+! --------------------------------------------------
+youtube.com##*[is_short]
+youtube.com##*[is_sub_short]
+youtube.com##*[is-shorts]
+
+! --------------------------------------------------
+! Shorts -- Modern View-Models & Shelves
+! --------------------------------------------------
+youtube.com##grid-shelf-view-model.ytGridShelfViewModelHost
+youtube.com##reel-shelf-view-model
+youtube.com##shorts-lockup-view-model
+youtube.com##shorts-lockup-view-model-v2
+
+! --------------------------------------------------
+! Shorts -- Universal Links, Tabs & Chips
+! --------------------------------------------------
+youtube.com##a[href^="/shorts/"]
+youtube.com#?#yt-tab-shape:has-text(/(?i)^Shorts$/)
+youtube.com#?#yt-chip-cloud-chip-renderer:has-text(/(?i)^Shorts$/)
+
+
+! ==================================================
+!  DESKTOP VERSION
+! ==================================================
+
+! --------------------------------------------------
+! Shorts -- Core Renderers
+! --------------------------------------------------
+youtube.com##ytd-reel-shelf-renderer
+youtube.com##ytd-reel-item-renderer
+youtube.com##ytd-video-renderer[is_short="true"]
+youtube.com##ytd-rich-item-renderer[is_short="true"]
+youtube.com##ytd-grid-video-renderer[is_short]
+
+! --------------------------------------------------
+! Shorts -- Shelves & Sections
+! --------------------------------------------------
+youtube.com#?#ytd-rich-section-renderer:has-text(/(?i)Shorts/)
+youtube.com#?#ytd-shelf-renderer:has-text(/(?i)Shorts/)
+
+! --------------------------------------------------
+! Shorts -- Legacy Overlay & Badge Fallbacks
+! --------------------------------------------------
+youtube.com#?#ytd-video-renderer:has([overlay-style="SHORTS"])
+youtube.com#?#ytd-rich-item-renderer:has([overlay-style="SHORTS"])
+youtube.com#?#ytd-grid-video-renderer:has([overlay-style="SHORTS"])
+youtube.com#?#ytd-rich-item-renderer:has(ytd-thumbnail-overlay-time-status-renderer[overlay-style="SHORTS"])
+
+! --------------------------------------------------
+! Shorts -- Navigation & Sidebar
+! --------------------------------------------------
+youtube.com#?#ytd-guide-entry-renderer:has-text(/(?i)^Shorts$/)
+youtube.com#?#ytd-mini-guide-entry-renderer:has-text(/(?i)^Shorts$/)
+youtube.com##a[title="Shorts"]
+youtube.com##ytd-mini-guide-entry-renderer[aria-label="Shorts"]
+
+! --------------------------------------------------
+! Shorts -- Empty Gap Cleanup (Unsupported In ABP)
+! --------------------------------------------------
+! [Unsupported in ABP] Remove empty gaps left by Shorts removal (:style is uBO-only)
+! youtube.com##ytd-rich-grid-row,#contents.ytd-rich-grid-row:style(display: contents !important)
+
+
+! ==================================================
+! MOBILE AND TABLET
+! ==================================================
+
+! --------------------------------------------------
+! Shorts -- Core Shelves & View-Models
+! --------------------------------------------------
+youtube.com##ytm-reel-shelf-renderer
+youtube.com##ytm-reel-item-renderer
+youtube.com##ytm-shorts-lockup-view-model
+youtube.com##ytm-shorts-lockup-view-model-v2
+
+! --------------------------------------------------
+! Shorys -- Feeds & Search Results
+! --------------------------------------------------
+youtube.com##ytm-video-with-context-renderer[is_short="true"]
+youtube.com##ytm-rich-item-renderer[is_short="true"]
+youtube.com##ytm-search ytd-video-renderer[is_short="true"]
+youtube.com##ytm-search ytm-video-with-context-renderer[is_short="true"]
+youtube.com##ytm-search ytm-reel-shelf-renderer
+youtube.com#?#ytm-rich-section-renderer:has-text(/(?i)Shorts/)
+youtube.com#?#ytm-item-section-renderer:has(ytm-reel-shelf-renderer)
+
+! --------------------------------------------------
+! Shorts -- Navigation / Pivot Bar
+! --------------------------------------------------
+youtube.com##ytm-pivot-bar-item-renderer:has(.pivot-shorts)
+youtube.com#?#ytm-pivot-bar-item-renderer:has-text(/(?i)^Shorts$/)
 
 ! --------------------------------------------------
 ! Ads (Mobile)
@@ -23,60 +120,6 @@ youtube.com###masthead-ad
 
 youtube.com##ytm-companion-ad-renderer
 youtube.com##ytm-promoted-sparkles-web-renderer
-
-
-! --------------------------------------------------
-! Shorts — Core (Future-proof)
-! --------------------------------------------------
-
-! Kill Shorts everywhere via internal attributes
-youtube.com##*[is_short]
-youtube.com##ytd-video-renderer[is_short="true"]
-youtube.com##ytd-rich-item-renderer[is_short="true"]
-youtube.com##ytd-grid-video-renderer[is_short]
-
-! Legacy overlay fallback (still used in some feeds)
-youtube.com#?#ytd-video-renderer:has([overlay-style="SHORTS"])
-youtube.com#?#ytd-rich-item-renderer:has([overlay-style="SHORTS"])
-youtube.com#?#ytd-grid-video-renderer:has([overlay-style="SHORTS"])
-
-
-! --------------------------------------------------
-! Shorts — Shelves / Sections
-! --------------------------------------------------
-
-youtube.com##ytd-reel-shelf-renderer
-youtube.com##grid-shelf-view-model.ytGridShelfViewModelHost
-youtube.com#?#ytd-rich-section-renderer:has-text(/(?i)Shorts/)
-
-! [Unsupported in ABP] Remove empty gaps left by Shorts removal (:style is uBO-only)
-! youtube.com##ytd-rich-grid-row,#contents.ytd-rich-grid-row:style(display: contents !important)
-
-
-! --------------------------------------------------
-! Shorts — Navigation / UI
-! --------------------------------------------------
-
-! Sidebar / guide
-youtube.com#?#ytd-guide-entry-renderer:has-text(/(?i)^Shorts$/)
-youtube.com#?#ytd-mini-guide-entry-renderer:has-text(/(?i)^Shorts$/)
-
-! Channel tabs
-youtube.com#?#yt-tab-shape:has-text(/(?i)^Shorts$/)
-
-! Chips / filters
-youtube.com#?#yt-chip-cloud-chip-renderer:has-text(/(?i)^Shorts$/)
-
-
-! --------------------------------------------------
-! Shorts (Mobile)
-! --------------------------------------------------
-
-youtube.com##ytm-reel-shelf-renderer
-youtube.com##ytm-search ytd-video-renderer[is_short="true"]
-youtube.com##ytm-search ytm-video-with-context-renderer[is_short="true"]
-youtube.com##ytm-search ytm-reel-shelf-renderer
-
 
 ! --------------------------------------------------
 ! Thumbnails & Hover Effects
