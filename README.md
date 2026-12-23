@@ -1,5 +1,5 @@
-title: "BDBN AdBlock List"
-🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO
+BDBN AdBlock List
+🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO 🌿
 
 # 🛡️ CleanWeb: AdBlock & Anti-Distraction Filter Lists 🚫✨
 
