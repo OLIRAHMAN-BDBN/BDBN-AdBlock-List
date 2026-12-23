@@ -1,6 +1,6 @@
 # 🇧🇩 - BDBN ADBLOCK LIST -  🇧🇩
 
-## 🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO 🌿
+## 🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO
 
 ### 🛡 CleanWeb: AdBlock & Anti-Distraction Filter Lists 
 
