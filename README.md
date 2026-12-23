@@ -2,7 +2,7 @@
 
 ## 🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO
 
-### 🛡 CleanWeb: AdBlock & Anti-Distraction Filter Lists 
+### 🛡 CleanWeb: AdBlock Filter Lists 🚫✅
 
 Welcome to **CleanWeb**! A curated, high-performance collection of **Adblock Plus (ABP)** and **AdGuard** filter lists designed to eliminate intrusive ads, tracking scripts, and algorithmic distractions across the web's biggest social and video platforms.
 
