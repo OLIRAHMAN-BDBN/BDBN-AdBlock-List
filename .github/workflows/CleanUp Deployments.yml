@@ -1,0 +1,24 @@
+name: Delete Failed Deployment
+on:
+  workflow_dispatch:
+
+permissions:
+  deployments: write
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete failed deployments
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          IDS=$(gh api repos/${{ github.repository }}/deployments --jq '.[] | select(.id != null) | .id')
+          for id in $IDS; do
+            STATE=$(gh api repos/${{ github.repository }}/deployments/$id/statuses --jq '.[0].state')
+            if [ "$STATE" = "failure" ] || [ "$STATE" = "error" ]; then
+              gh api -X POST repos/${{ github.repository }}/deployments/$id/statuses -f state=inactive
+              gh api -X DELETE repos/${{ github.repository }}/deployments/$id
+              echo "Deleted failed deployment $id"
+            fi
+          done
