@@ -1,0 +1,47 @@
+name: Update TimeStamp And Version
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'YouTube Pure (ABP).txt'
+
+concurrency:
+  group: "update-filter-list"
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Update Version and BDT Timestamp
+        run: |
+          CURRENT_DATE=$(TZ='Asia/Dhaka' date +'%Y.%m.%d')
+          CURRENT_TIME=$(TZ='Asia/Dhaka' date +'%B %d, %Y %H:%M:%S BDT')
+          CURRENT_VER=$(grep -oP '(?<=! Version: ).*' "YouTube Pure (ABP).txt")
+
+          if [[ "$CURRENT_VER" == "$CURRENT_DATE."* ]]; then
+            PATCH=$((${CURRENT_VER##*.} + 1))
+          else
+            PATCH=1
+          fi
+
+          NEW_VER="$CURRENT_DATE.$PATCH"
+          sed -i "s/^! Version:.*/! Version: $NEW_VER/" "YouTube Pure (ABP).txt"
+          sed -i "s/^! Last modified:.*/! Last modified: $CURRENT_TIME/" "YouTube Pure (ABP).txt"
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "OLIRAHMAN-BDBN"
+          git config user.email "322492739+OLIRAHMAN-BDBN@users.noreply.github.com"
+          git add "YouTube Pure (ABP).txt"
+          git diff --staged --quiet || (git commit -m "chore: update version & timestamp [skip ci]" && git push)
