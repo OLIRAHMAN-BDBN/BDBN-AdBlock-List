@@ -13,7 +13,7 @@ permissions:
 
 concurrency:
   group: update-timestamp
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   update-timestamp:
