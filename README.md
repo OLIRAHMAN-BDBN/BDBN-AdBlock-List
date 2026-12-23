@@ -1,7 +1,6 @@
 ---
 BDBN AdBlock List
 ---
-# Your existing Markdown content starts here...
 🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO
 
 # 🛡️ CleanWeb: AdBlock & Anti-Distraction Filter Lists 🚫✨
