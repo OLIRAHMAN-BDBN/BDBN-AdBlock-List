@@ -1,4 +1,4 @@
-name: Update TimeStamp And Version
+name: Update TimeStamp And Versio
 
 on:
   push:
