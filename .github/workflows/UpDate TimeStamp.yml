@@ -46,8 +46,8 @@ jobs:
 
       - name: Commit and push updated file
         run: |
-          git config --local user.email "github-actions[bot]@github.com"
-          git config --local user.name "github-actions[bot]"
+          git config --local user.name "OLIRAHMAN-BDBN"
+          git config --local user.email "OLIRAHMAN-BDBN@github.com"
           if ! git diff --quiet; then
             git add "YouTube Pure (ABP).txt"
             git commit -m "Update timestamp & version [skip ci]"
