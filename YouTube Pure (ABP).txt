@@ -73,6 +73,21 @@ youtube.com##yt-thumbnail-hover-overlay-toggle-actions-view-model
 ! youtube.com##yt-thumbnail-view-model
 ! m.youtube.com##ytm-thumbnail-cover
 
+! --------------------------------------------------
+! Homepage -- Full Feed Removal
+! --------------------------------------------------
+! Hides the entire home feed on both desktop and mobile
+youtube.com##ytd-browse[page-subtype="home"]
+youtube.com##ytm-browse[page-subtype="home"]
+youtube.com##[page-subtype="home"] #primary
+
+! --------------------------------------------------
+! Homepage -- Topic Chips & Category Filter Bar
+! --------------------------------------------------
+youtube.com##ytd-feed-filter-chip-bar-renderer
+youtube.com##ytm-feed-filter-chip-bar-renderer
+youtube.com##iron-selector#chips
+
 ! ==================================================
 ! DESKTOP VERSION
 ! ==================================================
@@ -129,6 +144,26 @@ www.youtube.com###hover-overlays.ytd-thumbnail
 www.youtube.com##ytd-thumbnail #mouseover-overlay
 www.youtube.com##ytd-thumbnail #hover-overlays
 
+! --------------------------------------------------
+! Homepage -- Minimal Mode (If Full Removal Is Disabled)
+! --------------------------------------------------
+! Note: Comment out the "Full Feed Removal" rules above to use this minimal 1-row layout
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > div#header
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > #contents > ytd-rich-grid-row:nth-child(n+2)
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > #contents > ytd-rich-grid-row + ytd-rich-section-renderer
+
+! --------------------------------------------------
+! Homepage -- Promotional Banners, Shelves & Nudges
+! --------------------------------------------------
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-banner-promo-renderer
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-statement-banner-renderer
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-primetime-promo-renderer
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-brand-video-singleton-renderer
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-brand-video-shelf-renderer
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-rich-section-renderer
+www.youtube.com##ytd-browse[page-subtype="home"] ytd-feed-nudge-renderer
+
 ! ==================================================
 ! MOBILE AND TABLET
 ! ==================================================
@@ -173,17 +208,16 @@ m.youtube.com##ytm-thumbnail-overlay-time-status-renderer[data-style="PREVIEW"]
 m.youtube.com##ytm-thumbnail-overlay-hover-layout-renderer
 
 ! --------------------------------------------------
-! Homepage
+! Homepage -- Mobile Feed, Shelves & Tab
 ! --------------------------------------------------
+m.youtube.com##ytm-browse[page-subtype="home"]
+m.youtube.com##ytm-browse[page-subtype="home"] ytm-rich-grid-renderer
+m.youtube.com##ytm-browse[page-subtype="home"] ytm-rich-section-renderer
+m.youtube.com##ytm-browse[page-subtype="home"] ytm-statement-banner-renderer
+m.youtube.com##.pivot-w2w.pivot-bar-item-tab
+m.youtube.com##ytm-pivot-bar-item-renderer:has(.pivot-w2w)
 
-! Remove homepage entirely
-youtube.com##ytd-browse[page-subtype="home"]
 
-! If homepage is enabled, keep it minimal
-youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > div#header
-youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > #contents > ytd-rich-grid-row:nth-child(n+2)
-youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > #contents > ytd-continuation-item-renderer
-youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-renderer > #contents > ytd-rich-grid-row + ytd-rich-section-renderer
 
 
 ! --------------------------------------------------
