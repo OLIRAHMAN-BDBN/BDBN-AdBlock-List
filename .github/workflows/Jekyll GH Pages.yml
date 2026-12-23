@@ -2,7 +2,8 @@ name: Deploy Jekyll With GitHub Pages Dependencies Preinstalled
 
 on:
   push:
-    branches: [ "main" ]
+    branches:
+      - main
     paths-ignore:
       - 'YouTube Pure (ABP).txt'
   workflow_dispatch:
@@ -13,24 +14,19 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Initialize SHA-256 Git repository
-        run: git init --object-format=sha256
-
       - name: Checkout SHA-256 repository
         run: |
           git init --object-format=sha256
           git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com{{ github.repository }}.git"
           git fetch --depth=1 origin "${{ github.ref_name }}"
           git checkout -b "${{ github.ref_name }}" FETCH_HEAD
-        with:
-          ref: ${{ github.ref_name }}
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
