@@ -1,4 +1,4 @@
-name: Deploy Jekyll Eith GitHub Pages Dependencies Preinstalled
+name: Deploy Jekyll With GitHub Pages Dependencies Preinstalled
 
 on:
   push:
@@ -20,18 +20,23 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Initialize SHA-256 Git repository
+        run: git init --object-format=sha256
+
       - name: Checkout
         uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}
-          fetch-depth: 0
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
+
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
           source: ./
           destination: ./_site
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
