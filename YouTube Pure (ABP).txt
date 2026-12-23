@@ -54,6 +54,24 @@ youtube.com#?#yt-tab-shape.ytTabShapeHostClickable.ytTabShapeHost > .ytTabShapeT
 youtube.com#?#yt-chip-cloud-chip-renderer:has-text(/(?i)^Shorts$/)
 youtube.com#?#.ytChipShapeHost:has-text(Shorts)
 
+! --------------------------------------------------
+! Thumbnails -- Autoplay-On-Hover & Inline Previews
+! --------------------------------------------------
+youtube.com###video-preview
+youtube.com###mouseover-overlay
+youtube.com##ytd-thumbnail-overlay-loading-preview-renderer[is-preview-loading]
+youtube.com##ytd-thumbnail-overlay-hover-layout-renderer
+youtube.com##.ytp-inline-preview-ui
+youtube.com##.ytp-inline-preview-controls
+youtube.com##yt-thumbnail-hover-overlay-toggle-actions-view-model
+
+! --------------------------------------------------
+! Thumbnails -- Thumbnail Removal (Optional)
+! --------------------------------------------------
+! Uncomment the rules below if you want NO thumbnails at all
+! youtube.com##ytd-thumbnail
+! youtube.com##yt-thumbnail-view-model
+! m.youtube.com##ytm-thumbnail-cover
 
 ! ==================================================
 ! DESKTOP VERSION
@@ -100,6 +118,16 @@ www.youtube.com##ytd-mini-guide-entry-renderer[aria-label="Shorts"]
 ! [Unsupported in ABP] Remove empty gaps left by Shorts removal (:style is uBO-only)
 ! www.youtube.com##ytd-rich-grid-row,#contents.ytd-rich-grid-row:style(display: contents !important)
 
+! --------------------------------------------------
+! Thumbnails -- Hover Overlays & Scrubber
+! --------------------------------------------------
+www.youtube.com##ytd-video-preview
+www.youtube.com##ytd-moving-thumbnail-renderer
+www.youtube.com##ytd-thumbnail-overlay-now-playing-renderer
+www.youtube.com##ytd-thumbnail-overlay-playback-status-renderer
+www.youtube.com###hover-overlays.ytd-thumbnail
+www.youtube.com##ytd-thumbnail #mouseover-overlay
+www.youtube.com##ytd-thumbnail #hover-overlays
 
 ! ==================================================
 ! MOBILE AND TABLET
@@ -136,21 +164,13 @@ m.youtube.com##.pivot-shorts.pivot-bar-item-tab
 m.youtube.com##ytm-pivot-bar-item-renderer:has(.pivot-shorts)
 m.youtube.com#?#ytm-pivot-bar-item-renderer:has-text(/(?i)^Shorts$/)
 
-
-
-
 ! --------------------------------------------------
-! Thumbnails & Hover Effects
+! Thumbnails -- Inline Video Previews
 ! --------------------------------------------------
-
-! Disable autoplay-on-hover previews
-youtube.com###video-preview
-youtube.com##ytd-thumbnail-overlay-loading-preview-renderer[is-preview-loading]
-youtube.com###mouseover-overlay
-
-! Uncomment if you want NO thumbnails at all
-! youtube.com##ytd-thumbnail
-
+m.youtube.com##ytm-video-preview
+m.youtube.com##.media-item-thumbnail-container .video-preview
+m.youtube.com##ytm-thumbnail-overlay-time-status-renderer[data-style="PREVIEW"]
+m.youtube.com##ytm-thumbnail-overlay-hover-layout-renderer
 
 ! --------------------------------------------------
 ! Homepage
