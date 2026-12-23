@@ -1,4 +1,4 @@
-name: Update TimeStamp And Version
+name: Update Timestamp and Version
 
 on:
   push:
@@ -47,7 +47,7 @@ jobs:
       - name: Commit and push changes
         run: |
           AUTH=$(printf "x-access-token:%s" "${{ secrets.GITHUB_TOKEN }}" | base64 -w 0)
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@github.com"
+          git config user.name "OLIRAHMAN-BDBN"
+          git config user.email "322492739+OLIRAHMAN-BDBN@users.noreply.github.com"
           git add "YouTube Pure (ABP).txt"
           git diff --staged --quiet || (git commit -m "chore: update version & timestamp [skip ci]" && git -c "http.extraheader=AUTHORIZATION: basic ${AUTH}" push -u origin main)
