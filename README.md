@@ -1,3 +1,5 @@
+<style>.markdown-body > h1:first-child { display: none; }</style>
+
 # 🇧🇩 - BDBN ADBLOCK LIST -  🇧🇩
 
 ## BrOwSe WeB aDsFrEe - sTaY cLeAn PrO
