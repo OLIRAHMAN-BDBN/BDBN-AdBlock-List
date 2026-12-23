@@ -1,4 +1,4 @@
-BDBN-AdBlock-List
+BDBN AdBlock List
 🌿 BrOwSe WeB aDsFrEe - sTaY cLeAn PrO
 
 # 🛡️ CleanWeb: AdBlock & Anti-Distraction Filter Lists 🚫✨
