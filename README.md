@@ -91,4 +91,4 @@ Found a stubborn ad that slipped through, or did a site update break a layout? ð
 
 Distributed under the **MIT License**. See `LICENSE` for more information.
 
-*Disclaimer: This project is independently maintained and is not affiliated with YouTube, Google, X Corp, Meta, Adblock Plus, or AdGuard*
+*Disclaimer: This project is independently maintained and is not affiliated with YouTube, Google, X Corp, Meta, Adblock Plus, or AdGuard.*
