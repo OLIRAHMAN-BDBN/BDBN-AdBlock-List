@@ -3,7 +3,7 @@
 ! Version: 2026.12.24.02
 ! Description: 🚫 Ads & Sponsors Removed. 🧹 Distractions & Clutter Hidden. 
 ! Last modified: December 24, 2026 18:57:37 BDT
-! Homepage: https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/
+! Homepage: 
 
 ! --------------------------------------------------
 ! Ads (Desktop)
