@@ -15,7 +15,7 @@
   <a class="subscribe-btn" href="https://adblockplus.org">
     🦁 Brave
   </a>
-  <a class="raw-btn" href="https://github.io">
+  <a class="raw-btn" href="https://olirahman-bdbn.github.io/BDBN-AdBlock-List/YouTube%20Pure%20(ABP).txt">
     📄 Raw List
   </a>
 </div>
@@ -69,7 +69,7 @@ These lists are built using standard **ABP** and **AdGuard** extended CSS & scri
 
 ### 🧩 Modular Lists (Pick & Choose)
 
-* ▶️ **YouTube Pure** — *Ad-free playback + Shorts & recommendation blocker* — [View Raw List](https://github.io).
+* ▶️ **YouTube Pure** — *Ad-free playback + Shorts & recommendation blocker* — [View Raw List](https://olirahman-bdbn.github.io/BDBN-AdBlock-List/YouTube%20Pure%20(ABP).txt).
 * 𝕏 **Twitter / X Minimal** — *Removes promoted posts, Premium nags, and sidebar noise* — *(Coming Soon)*
 * 📸 **Instagram Focus** — *Strips sponsored posts and "Suggested" feed clutter* — *(Coming Soon)*
 * 📘 **Facebook Declutter** — *Hides sponsored content, ads, and trackers* — *(Coming Soon)*
@@ -82,8 +82,8 @@ Found a stubborn ad that slipped through, or did a site update break a layout? �
 
 * 🐛 **Report a Bug:** Open an Issue with the website URL, screenshot, and the ad blocker you are using.
 * 💡 **Submit a Filter:** Fork the repository and open a Pull Request with your tested ABP/AdGuard rules.
-* 💻 **[View Source Code on GitHub](https://github.com)** — Open source.
-* 💬 **Feedback welcome!** Report bugs or suggest features through [GitHub Issues](https://github.com).
+* 💻 **[View Source Code on GitHub](https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/)** — Open source.
+* 💬 **Feedback welcome!** Report bugs or suggest features through [GitHub Issues]([https://github.com](https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/issues/).
 
 ---
 
