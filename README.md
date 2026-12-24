@@ -15,7 +15,7 @@
   <a class="subscribe-btn" href="https://adblockplus.org">
     🛡️ Subscribe (uBlock Origin)
   </a>
-  <a class="raw-btn" href="https://github.io](https://olirahman-bdbn.github.io/BDBN-AdBlock-List/">
+  <a class="raw-btn" href="https://olirahman-bdbn.github.io/BDBN-AdBlock-List/">
     📄 View Raw Filter List
   </a>
 </div>
