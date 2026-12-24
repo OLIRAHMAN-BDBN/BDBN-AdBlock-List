@@ -15,7 +15,7 @@
   <a class="subscribe-btn" href="https://adblockplus.org">
     🛡️ Subscribe (uBlock Origin)
   </a>
-  <a class="raw-btn" href="https://olirahman-bdbn.github.io/BDBN-AdBlock-List/YouTube%20Pure%20(ABP).txt)">
+  <a class="raw-btn" href="https://olirahman-bdbn.github.io/BDBN-AdBlock-List/YouTube%20Pure%20(ABP).txt">
     📄 View Raw Filter List
   </a>
 </div>
