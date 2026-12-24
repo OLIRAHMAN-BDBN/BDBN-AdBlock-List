@@ -1,8 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: YouTube Pure (ABP)
-! Version: 2026.12.24.04
+! Version: 2026.12.24.05
 ! Description: 🚫 Ads & Sponsors Removed. 🧹 Distractions & Clutter Hidden. 
-! Last modified: December 24, 2026 19:22:11 BDT
+! Last modified: December 24, 2026 19:26:09 BDT
+! Homepage: https://olirahman-bdbn.github.io/BDBN-AdBlock-List/
 
 ! --------------------------------------------------
 ! Ads (Desktop)
