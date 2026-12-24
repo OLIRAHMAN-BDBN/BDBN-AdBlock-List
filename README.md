@@ -2,6 +2,15 @@
 
 ## BrOwSe WeB aDsFrEe - sTaY cLeAn PrO
 
+<div class="subscribe-box">
+  <a class="subscribe-btn" href="abp:subscribe?location=https%3A%2F%githubusercontent.com%2FOLIRAHMAN-BDBN%2FBDBN-AdBlock-List%2Fmain%2FYouTube%2520Pure%2520(ABP).txt&title=BDBN%20YouTube%20Pure">
+    ➕ Subscribe (AdBlock / uBlock / AdGuard)
+  </a>
+  <a class="raw-btn" href="https://githubusercontent.com">
+    📄 View Raw Filter List
+  </a>
+</div>
+
 ### 🛡 CleanWeb: AdBlock Filter Lists 🚫✅
 
 Welcome to **CleanWeb**! A curated, high-performance collection of **Adblock Plus (ABP)** and **AdGuard** filter lists designed to eliminate intrusive ads, tracking scripts, and algorithmic distractions across the web's biggest social and video platforms.
