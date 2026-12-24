@@ -34,21 +34,21 @@ Reclaim your focus, speed up your browsing, and enjoy a clutter-free internet! �
 
 ## ⚙️ Compatibility
 
-These lists are built using standard **ABP** and **AdGuard** extended CSS & scriptlet syntax, making them compatible with [0.1.2]:
+These lists are built using standard **ABP** and **AdGuard** extended CSS & scriptlet syntax, making them compatible with:
 
-* 🛡️ **uBlock Origin** *(Recommended)* [0.1.2]
-* 🔰 **AdGuard** (Browser Extension, Desktop, & Mobile Apps) [0.1.2]
-* 🛑 **Adblock Plus (ABP)** [0.1.2]
-* 🦁 **Brave Browser** (Custom Filter Lists) [0.1.2]
+* 🛡️ **uBlock Origin** *(Recommended)* 
+* 🔰 **AdGuard** (Browser Extension, Desktop, & Mobile Apps)
+* 🛑 **Adblock Plus (ABP)**
+* 🦁 **Brave Browser** (Custom Filter Lists)
 
 ---
 
 ## 🚀 Quick Installation
 
-1. **Copy the Raw Filter URL** of the list you want to use from the section below. 📋 [0.1.2]
-2. Open your ad blocker's **Dashboard / Settings**. ⚙️ [0.1.2]
-3. Navigate to the **Filter Lists** (or *Custom Filters*) tab. 📂 [0.1.2]
-4. Paste the URL into the **"Import" / "Custom"** field and click **Apply / Update**. ✅ [0.1.2]
+1. **Copy the Raw Filter URL** of the list you want to use from the section below. 📝
+2. Open your ad blocker's **Dashboard / Settings**. ⚙️
+3. Navigate to the **Filter Lists** (or *Custom Filters*) tab. 📂
+4. Paste the URL into the **"Import" / "Custom"** field and click **Apply / Update**. ✅
 
 ---
 
@@ -60,7 +60,7 @@ These lists are built using standard **ABP** and **AdGuard** extended CSS & scri
 
 ### 🧩 Modular Lists (Pick & Choose)
 
-* ▶️ **YouTube Pure** — *Ad-free playback + Shorts & recommendation blocker* — [View Raw List]([https://github.io](https://olirahman-bdbn.github.io/BDBN-AdBlock-List/YouTube%20Pure%20(ABP).txt)) [0.1.2]
+* ▶️ **YouTube Pure** — *Ad-free playback + Shorts & recommendation blocker* — [View Raw List]([https://github.io](https://olirahman-bdbn.github.io/BDBN-AdBlock-List/YouTube%20Pure%20(ABP).txt).
 * 𝕏 **Twitter / X Minimal** — *Removes promoted posts, Premium nags, and sidebar noise* — *(Coming Soon)*
 * 📸 **Instagram Focus** — *Strips sponsored posts and "Suggested" feed clutter* — *(Coming Soon)*
 * 📘 **Facebook Declutter** — *Hides sponsored content, ads, and trackers* — *(Coming Soon)*
@@ -69,17 +69,17 @@ These lists are built using standard **ABP** and **AdGuard** extended CSS & scri
 
 ### 🤝 Contributing & Reporting Issues
 
-Found a stubborn ad that slipped through, or did a site update break a layout? 🛠️ [0.1.2]
+Found a stubborn ad that slipped through, or did a site update break a layout? 🛠️
 
-* 🐛 **Report a Bug:** Open an Issue with the website URL, screenshot, and the ad blocker you are using. [0.1.2]
-* 💡 **Submit a Filter:** Fork the repository and open a Pull Request with your tested ABP/AdGuard rules. [0.1.2]
-* 💻 **[View Source Code on GitHub]([https://github.com](https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/)** — Open source. [0.1.2]
-* 💬 **Feedback welcome!** Report bugs or suggest features through [GitHub Issues]([https://github.com](https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/issues/). [0.1.2]
+* 🐛 **Report a Bug:** Open an Issue with the website URL, screenshot, and the ad blocker you are using.
+* 💡 **Submit a Filter:** Fork the repository and open a Pull Request with your tested ABP/AdGuard rules.
+* 💻 **[View Source Code on GitHub]([https://github.com](https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/)** — Open source.
+* 💬 **Feedback welcome!** Report bugs or suggest features through [GitHub Issues]([https://github.com](https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/issues/).
 
 ---
 
 ### 📜 License & Disclaimer
 
-Distributed under the **MIT License**. See `LICENSE` for more information [0.1.2].
+Distributed under the **MIT License**. See `LICENSE` for more information.
 
 *Disclaimer: This project is independently maintained and is not affiliated with YouTube, Google, X Corp, Meta, Adblock Plus, or AdGuard [0.1.2].*
