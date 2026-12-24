@@ -22,7 +22,7 @@ jobs:
     steps:
       - name: Checkout SHA-256 Repository
         run: |
-          AUTH=$(printf "x-access-token:%s" "${{ secrets.GITHUB_TOKEN }}" | base64 -w 0)
+          AUTH=$(printf "x-access-token:%s" "${{ secrets.OLIRAHMAN_TOKEN }}" | base64 -w 0)
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git init --object-format=sha256
           git config user.name "OLIRAHMAN-BDBN"
@@ -77,12 +77,12 @@ jobs:
 
           # 6. Homepage (insert after Last modified if missing)
           if ! grep -q "^! Homepage:" "$FILE"; then
-            sed -i '/^! Last modified:/a ! Homepage: https://olirahman-bdbn.github.io/BDBN-AdBlock-List/' "$FILE"
+            sed -i '/^! Last modified:/a ! Homepage: https://github.io' "$FILE"
           fi
 
       - name: Commit And Push Changes
         run: |
-          AUTH=$(printf "x-access-token:%s" "${{ secrets.GITHUB_TOKEN }}" | base64 -w 0)
+          AUTH=$(printf "x-access-token:%s" "${{ secrets.OLIRAHMAN_TOKEN }}" | base64 -w 0)
           git config user.name "OLIRAHMAN-BDBN"
           git config user.email "322492739+OLIRAHMAN-BDBN@users.noreply.github.com"
           git add "YouTube Pure (ABP).txt"
