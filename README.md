@@ -3,10 +3,19 @@
 ## BrOwSe WeB aDsFrEe - sTaY cLeAn PrO
 
 <div class="subscribe-box">
-  <a class="subscribe-btn" href="abp:subscribe?location=https%3A%2F%2Folirahman-bdbn.github.io%2FBDBN-AdBlock-List%2FYouTube%2520Pure%2520(ABP).txt&title=BDBN%20YouTube%20Pure">
-    ➕ Subscribe (AdBlock / uBlock / AdGuard)
+  <a class="subscribe-btn" href="https://adblockplus.org">
+    🛑 Subscribe (Adblock Plus)
   </a>
-  <a class="raw-btn" href="https://olirahman-bdbn.github.io/BDBN-AdBlock-List/YouTube%20Pure%20(ABP).txt">
+  <a class="subscribe-btn" href="https://adtidy.org">
+    🔰 Subscribe (AdGuard)
+  </a>
+  <a class="subscribe-btn" href="https://adblockplus.org">
+    🛡️ Subscribe (uBlock)
+  </a>
+  <a class="subscribe-btn" href="https://adblockplus.org">
+    🛡️ Subscribe (uBlock Origin)
+  </a>
+  <a class="raw-btn" href="https://github.io](https://olirahman-bdbn.github.io/BDBN-AdBlock-List/">
     📄 View Raw Filter List
   </a>
 </div>
