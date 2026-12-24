@@ -2,7 +2,7 @@
 ! Title: YouTube Pure (ABP)
 ! Version: 2026.12.24.02
 ! Description: 🚫 Ads & Sponsors Removed. 🧹 Distractions & Clutter Hidden. 
-! Last modified:  BDT
+
 ! Homepage: https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/
 
 ! --------------------------------------------------
