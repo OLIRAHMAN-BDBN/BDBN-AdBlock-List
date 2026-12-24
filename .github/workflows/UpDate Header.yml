@@ -1,4 +1,4 @@
-name: Update TimeStamp And  Version
+name: Update Header
 
 on:
   push:
@@ -20,7 +20,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ci]')
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout SHA-256 repository
+      - name: CheckOut SHA-256 Repository
         run: |
           AUTH=$(printf "x-access-token:%s" "${{ secrets.GITHUB_TOKEN }}" | base64 -w 0)
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
@@ -31,11 +31,12 @@ jobs:
           git -c "http.extraheader=AUTHORIZATION: basic ${AUTH}" fetch --depth=1 origin main
           git checkout -b main FETCH_HEAD
 
-      - name: Update Version and BDT Timestamp
+            - name: Update Header
         run: |
+          FILE="YouTube Pure (ABP).txt"
           CURRENT_DATE=$(TZ='Asia/Dhaka' date +'%Y.%m.%d')
           CURRENT_TIME=$(TZ='Asia/Dhaka' date +'%B %d, %Y %H:%M:%S BDT')
-          CURRENT_VER=$(grep -oP '(?<=! Version: ).*' "YouTube Pure (ABP).txt" || true)
+          CURRENT_VER=$(grep -oP '(?<=! Version: ).*' "$FILE" || true)
 
           if [[ "$CURRENT_VER" == "$CURRENT_DATE."* ]]; then
             PATCH=$(printf "%02d" $((10#${CURRENT_VER##*.} + 1)))
@@ -45,18 +46,38 @@ jobs:
 
           NEW_VER="$CURRENT_DATE.$PATCH"
 
-          if grep -q "^! Version:" "YouTube Pure (ABP).txt"; then
-            sed -i "s/^! Version:.*/! Version: $NEW_VER/" "YouTube Pure (ABP).txt"
-          elif grep -q "^! Title:" "YouTube Pure (ABP).txt"; then
-            sed -i "/^! Title:/a ! Version: $NEW_VER" "YouTube Pure (ABP).txt"
-          else
-            sed -i "1a ! Version: $NEW_VER" "YouTube Pure (ABP).txt"
+          # 1. Ensure [Adblock Plus 2.0] is on line 1
+          if ! head -n 1 "$FILE" | grep -q "^\[Adblock Plus 2\.0\]"; then
+            sed -i '1i [Adblock Plus 2.0]' "$FILE"
           fi
 
-          if grep -q "^! Last modified:" "YouTube Pure (ABP).txt"; then
-            sed -i "s/^! Last modified:.*/! Last modified: $CURRENT_TIME/" "YouTube Pure (ABP).txt"
+          # 2. Title (right after [Adblock Plus 2.0])
+          if ! grep -q "^! Title:" "$FILE"; then
+            sed -i '/^\[Adblock Plus 2\.0\]/a ! Title: YouTube Pure (ABP)' "$FILE"
+          fi
+
+          # 3. Version (update in place, or insert after Title)
+          if grep -q "^! Version:" "$FILE"; then
+            sed -i "s/^! Version:.*/! Version: $NEW_VER/" "$FILE"
           else
-            sed -i "/^! Description:/a ! Last modified: $CURRENT_TIME" "YouTube Pure (ABP).txt"
+            sed -i "/^! Title:/a ! Version: $NEW_VER" "$FILE"
+          fi
+
+          # 4. Description (insert after Version if missing)
+          if ! grep -q "^! Description:" "$FILE"; then
+            sed -i '/^! Version:/a ! Description: 🚫 Ads & Sponsors Removed. 🧹 Distractions & Clutter Hidden.' "$FILE"
+          fi
+
+          # 5. Last modified (update in place, or insert after Description)
+          if grep -q "^! Last modified:" "$FILE"; then
+            sed -i "s/^! Last modified:.*/! Last modified: $CURRENT_TIME/" "$FILE"
+          else
+            sed -i "/^! Description:/a ! Last modified: $CURRENT_TIME" "$FILE"
+          fi
+
+          # 6. Homepage (insert after Last modified if missing)
+          if ! grep -q "^! Homepage:" "$FILE"; then
+            sed -i '/^! Last modified:/a ! Homepage: https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/' "$FILE"
           fi
 
       - name: Commit and push changes
