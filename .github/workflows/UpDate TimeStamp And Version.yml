@@ -1,4 +1,4 @@
-name: Update TimeStamp And Version
+name: Update TimeStamp And  Version
 
 on:
   push:
@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   update:
-    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ci]')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout SHA-256 repository
@@ -44,8 +44,16 @@ jobs:
           fi
 
           NEW_VER="$CURRENT_DATE.$PATCH"
-          sed -i "s/^! Version:.*/! Version: $NEW_VER/" "YouTube Pure (ABP).txt"
-          sed -i "s/^! Last modified:.*/! Last modified: $CURRENT_TIME/" "YouTube Pure (ABP).txt"
+
+          if grep -q "^! Version:" "YouTube Pure (ABP).txt"; then
+            sed -i "s/^! Version:.*/! Version: $NEW_VER/" "YouTube Pure (ABP).txt"
+          fi
+
+          if grep -q "^! Last modified:" "YouTube Pure (ABP).txt"; then
+            sed -i "s/^! Last modified:.*/! Last modified: $CURRENT_TIME/" "YouTube Pure (ABP).txt"
+          else
+            sed -i "/^! Description:/a ! Last modified: $CURRENT_TIME" "YouTube Pure (ABP).txt"
+          fi
 
       - name: Commit and push changes
         run: |
