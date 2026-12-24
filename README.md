@@ -83,7 +83,7 @@ Found a stubborn ad that slipped through, or did a site update break a layout? �
 * 🐛 **Report a Bug:** Open an Issue with the website URL, screenshot, and the ad blocker you are using.
 * 💡 **Submit a Filter:** Fork the repository and open a Pull Request with your tested ABP/AdGuard rules.
 * 💻 **[View Source Code on GitHub](https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/)** — Open source.
-* 💬 **Feedback welcome!** Report bugs or suggest features through [GitHub Issues](https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/issues/).
+* 💬 **Feedback welcome!** Report bugs or suggest features through **[GitHub Issues](https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/issues/)**.
 
 ---
 
