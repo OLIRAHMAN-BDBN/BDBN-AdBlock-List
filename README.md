@@ -3,7 +3,6 @@
 ## BrOwSe WeB aDsFrEe - sTaY cLeAn PrO
 
 <div class="subscribe-box">
-<div class="subscribe-box">
   <a class="subscribe-btn" href="abp:subscribe?location=https%3A%2F%2Folirahman-bdbn.github.io%2FBDBN-AdBlock-List%2FYouTube%2520Pure%2520(ABP).txt&title=BDBN%20YouTube%20Pure">
     ➕ Subscribe (AdBlock / uBlock / AdGuard)
   </a>
@@ -11,6 +10,8 @@
     📄 View Raw Filter List
   </a>
 </div>
+
+---
 
 ### 🛡 CleanWeb: AdBlock Filter Lists 🚫✅
 
