@@ -6,7 +6,7 @@
   <a class="subscribe-btn" href="abp:subscribe?location=https%3A%2F%2Folirahman-bdbn.github.io%2FBDBN-AdBlock-List%2FYouTube%2520Pure%2520(ABP).txt&title=BDBN%20YouTube%20Pure">
     ➕ Subscribe (AdBlock / uBlock / AdGuard)
   </a>
-  <a class="raw-btn" href="https://github.io">
+  <a class="raw-btn" href="./YouTube%20Pure%20(ABP).txt">
     📄 View Raw Filter List
   </a>
 </div>
@@ -57,7 +57,7 @@ These lists are built using standard **ABP** and **AdGuard** extended CSS & scri
 
 🧩 Modular Lists (Pick & Choose)
 
-• ▶️ **YouTube Pure** — *Ad-free playback + Shorts & recommendation blocker* — <a href="{{ '/YouTube%20Pure%20(ABP).txt' | https://raw.githubusercontent.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/refs/heads/main/YouTube%20Pure%20(ABP).txt}}">YouTube Pure</a>
+• ▶️ - ▶ **YouTube Pure** — *Ad-free playback + Shorts & recommendation blocker* — [YouTube Pure](./YouTube%20Pure%20(ABP).txt)
 
 • 𝕏 Twitter / X Minimal — Removes promoted posts, Premium nags, and sidebar noise
 https://githubusercontent.com
