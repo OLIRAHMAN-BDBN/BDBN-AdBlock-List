@@ -57,7 +57,7 @@ These lists are built using standard **ABP** and **AdGuard** extended CSS & scri
 
 🧩 Modular Lists (Pick & Choose)
 
-• ▶️ YouTube Pure — Ad-free playback + Shorts & recommendation blocker -- [YouTube Pure](https://github.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/blob/main/YouTube%20Pure%20(ABP).txt)
+• ▶️ YouTube Pure — Ad-free playback + Shorts & recommendation blocker -- - ▶ **YouTube Pure** — *Ad-free playback + Shorts & recommendation blocker* — <a href="{{ '/YouTube%20Pure%20(ABP).txt' | https://raw.githubusercontent.com/OLIRAHMAN-BDBN/BDBN-AdBlock-List/refs/heads/main/YouTube%20Pure%20(ABP).txt}}">YouTube Pure</a>
 
 • 𝕏 Twitter / X Minimal — Removes promoted posts, Premium nags, and sidebar noise
 https://githubusercontent.com
