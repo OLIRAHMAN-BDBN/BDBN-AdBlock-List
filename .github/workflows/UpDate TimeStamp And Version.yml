@@ -47,6 +47,10 @@ jobs:
 
           if grep -q "^! Version:" "YouTube Pure (ABP).txt"; then
             sed -i "s/^! Version:.*/! Version: $NEW_VER/" "YouTube Pure (ABP).txt"
+          elif grep -q "^! Title:" "YouTube Pure (ABP).txt"; then
+            sed -i "/^! Title:/a ! Version: $NEW_VER" "YouTube Pure (ABP).txt"
+          else
+            sed -i "1a ! Version: $NEW_VER" "YouTube Pure (ABP).txt"
           fi
 
           if grep -q "^! Last modified:" "YouTube Pure (ABP).txt"; then
