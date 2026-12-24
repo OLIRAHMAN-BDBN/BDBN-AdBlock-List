@@ -9,7 +9,6 @@
 ! Ads (Desktop)
 ! --------------------------------------------------
 
-
 youtube.com##ytd-mealbar-promo-renderer
 youtube.com##ytd-carousel-ad-renderer
 youtube.com##ytd-ad-slot-renderer
