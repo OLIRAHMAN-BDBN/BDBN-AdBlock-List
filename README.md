@@ -15,9 +15,9 @@
 
 ### 🛡 CleanWeb: AdBlock Filter Lists 🚫✅
 
-Welcome to **CleanWeb**! A curated, high-performance collection of **Adblock Plus (ABP)** and **AdGuard** filter lists designed to eliminate intrusive ads, tracking scripts, and algorithmic distractions across the web's biggest social and video platforms [0.1.2].
+Welcome to **CleanWeb**! A curated, high-performance collection of **Adblock Plus (ABP)** and **AdGuard** filter lists designed to eliminate intrusive ads, tracking scripts, and algorithmic distractions across the web's biggest social and video platforms.
 
-Reclaim your focus, speed up your browsing, and enjoy a clutter-free internet! ⚡🧘‍♂️ [0.1.2]
+Reclaim your focus, speed up your browsing, and enjoy a clutter-free internet! ⚡🧘‍♂️
 
 ---
 
@@ -26,7 +26,7 @@ Reclaim your focus, speed up your browsing, and enjoy a clutter-free internet! �
 | Platform | 🚫 Ads & Sponsors Removed | 🧹 Distractions & Clutter Hidden |
 | :--- | :--- | :--- |
 | ▶️ **YouTube** | Pre-roll/mid-roll video ads, banner overlays, sponsored cards, & homepage mastheads. | Shorts shelves, "People also watched" clutter, end-screen popups, & sidebar recommendations. |
-| 𝕏 **Twitter** | Promoted tweets, sponsored trends, & ad-injected timeline cards. | "Who to follow" boxes, "Subscribe to Premium" nags, & algorithmic "For You" clutter. |
+| 𝕏 -**Twitter** | Promoted tweets, sponsored trends, & ad-injected timeline cards. | "Who to follow" boxes, "Subscribe to Premium" nags, & algorithmic "For You" clutter. |
 | 📸 **Instagram** | Sponsored feed posts, Story ads, & Reels advertisements. | "Suggested for you" feed injections, Explore page clutter, & login popups. |
 | 📘 **Facebook** | Sponsored feed posts, marketplace ads, & right-column banners. | Reels & short videos blocks, "People You May Know," & suggested group spam. |
 
@@ -60,9 +60,9 @@ These lists are built using standard **ABP** and **AdGuard** extended CSS & scri
 
 ### 🧩 Modular Lists (Pick & Choose)
 
-* ▶️ **YouTube Pure** — *Ad-free playback + Shorts & recommendation blocker* — [View Raw List](https://olirahman-bdbn.github.io/BDBN-AdBlock-List/YouTube%20Pure%20(ABP).txt).
-* 𝕏 **Twitter / X Minimal** — *Removes promoted posts, Premium nags, and sidebar noise* — *(Coming Soon)*
-* 📸 **Instagram Focus** — *Strips sponsored posts and "Suggested" feed clutter* — *(Coming Soon)*
+*  ▶️ **YouTube Pure** — *Ad-free playback + Shorts & recommendation blocker* — [View Raw List](https://olirahman-bdbn.github.io/BDBN-AdBlock-List/YouTube%20Pure%20(ABP).txt).
+*  𝕏 **Twitter / X Minimal** — *Removes promoted posts, Premium nags, and sidebar noise* — *(Coming Soon)*
+*  📸 **Instagram Focus** — *Strips sponsored posts and "Suggested" feed clutter* — *(Coming Soon)*
 * 📘 **Facebook Declutter** — *Hides sponsored content, ads, and trackers* — *(Coming Soon)*
 
 ---
@@ -82,4 +82,4 @@ Found a stubborn ad that slipped through, or did a site update break a layout? �
 
 Distributed under the **MIT License**. See `LICENSE` for more information.
 
-*Disclaimer: This project is independently maintained and is not affiliated with YouTube, Google, X Corp, Meta, Adblock Plus, or AdGuard [0.1.2].*
+*Disclaimer: This project is independently maintained and is not affiliated with YouTube, Google, X Corp, Meta, Adblock Plus, or AdGuard*
