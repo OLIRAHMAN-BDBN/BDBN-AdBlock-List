@@ -26,8 +26,8 @@ jobs:
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git init --object-format=sha256
           git config user.name "OLIRAHMAN-BDBN"
-          git config user.email "322492739+OLIRAHMAN-BDBN@users.noreply.github.com"
-          git remote add origin "https://github.com{{ OLIRAHMAN-BDBN/BDBN-AdBlock- List }}.git"
+          git config user.email "322492739+OLIRAHMAN-BDBN@github.com"
+          git remote add origin "https://github.com{{ github.repository }}.git"
           git -c "http.extraheader=AUTHORIZATION: basic ${AUTH}" fetch --depth=1 origin main
           git checkout -b main FETCH_HEAD
 
@@ -35,12 +35,12 @@ jobs:
         run: |
           CURRENT_DATE=$(TZ='Asia/Dhaka' date +'%Y.%m.%d')
           CURRENT_TIME=$(TZ='Asia/Dhaka' date +'%B %d, %Y %H:%M:%S BDT')
-          CURRENT_VER=$(grep -oP '(?<=! Version: ).*' "YouTube Pure (ABP).txt")
+          CURRENT_VER=$(grep -oP '(?<=! Version: ).*' "YouTube Pure (ABP).txt" || true)
 
           if [[ "$CURRENT_VER" == "$CURRENT_DATE."* ]]; then
-            PATCH=$((${CURRENT_VER##*.} + 1))
+            PATCH=$(printf "%02d" $((10#${CURRENT_VER##*.} + 1)))
           else
-            PATCH=1
+            PATCH="01"
           fi
 
           NEW_VER="$CURRENT_DATE.$PATCH"
@@ -51,6 +51,6 @@ jobs:
         run: |
           AUTH=$(printf "x-access-token:%s" "${{ secrets.GITHUB_TOKEN }}" | base64 -w 0)
           git config user.name "OLIRAHMAN-BDBN"
-          git config user.email "322492739+OLIRAHMAN-BDBN@users.noreply.github.com"
+          git config user.email "322492739+OLIRAHMAN-BDBN@github.com"
           git add "YouTube Pure (ABP).txt"
           git diff --staged --quiet || (git commit -m "chore: update version & timestamp [skip ci]" && git -c "http.extraheader=AUTHORIZATION: basic ${AUTH}" push -u origin main)
