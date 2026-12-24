@@ -4,16 +4,12 @@
 
 <div class="subscribe-box">
   <a class="subscribe-btn" href="https://adblockplus.org">
-    🛑 Subscribe (Adblock Plus)
-  </a>
-  <a class="subscribe-btn" href="https://adtidy.org">
+    🛑 Subscribe (Adblock Plus) - <a class="subscribe-btn" href="https://adtidy.org">
     🔰 Subscribe (AdGuard)
   </a>
   <a class="subscribe-btn" href="https://adblockplus.org">
-    🛡️ Subscribe (uBlock)
-  </a>
-  <a class="subscribe-btn" href="https://adblockplus.org">
-    🛡️ Subscribe (uBlock Origin)
+    🛡️ Subscribe (uBlock Origin) -  <a class="subscribe-btn" href="https://adblockplus.org">
+    🦁 Subscribe (Brave)
   </a>
   <a class="raw-btn" href="https://olirahman-bdbn.github.io/BDBN-AdBlock-List/YouTube%20Pure%20(ABP).txt">
     📄 View Raw Filter List
