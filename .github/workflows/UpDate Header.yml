@@ -77,7 +77,7 @@ jobs:
 
           # 6. Homepage (insert after Last modified if missing)
           if ! grep -q "^! Homepage:" "$FILE"; then
-            sed -i '/^! Last modified:/a ! Homepage: https://github.io' "$FILE"
+            sed -i '/^! Last modified:/a ! Homepage: https://olirahman-bdbn.github.io/BDBN-AdBlock-List/' "$FILE"
           fi
 
       - name: Commit And Push Changes
