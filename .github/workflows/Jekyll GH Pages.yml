@@ -21,7 +21,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout SHA-256 repository
+      - name: Checkout SHA-256 Repository
         run: |
           AUTH=$(printf "x-access-token:%s" "${{ secrets.GITHUB_TOKEN }}" | base64 -w 0)
           git init --object-format=sha256
