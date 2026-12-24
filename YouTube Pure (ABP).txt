@@ -3,7 +3,6 @@
 ! Version: 2026.12.24.04
 ! Description: 🚫 Ads & Sponsors Removed. 🧹 Distractions & Clutter Hidden. 
 ! Last modified: December 24, 2026 19:22:11 BDT
-! Homepage: https://github.io
 
 ! --------------------------------------------------
 ! Ads (Desktop)
