@@ -1,2 +1,2 @@
-*.txt linguist-language="Adblock Filter List" linguist-detectable=true
+*.txt linguist-language=Adblock-Filter-List linguist-detectable
 *.html linguist-vendored
